@@ -1,0 +1,844 @@
+<html lang="en" id="htmlRoot"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIKTC Campus Hub - Theory Assignments Tracker</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="manifest" href="manifest.json">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .light .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            border: 1px solid rgba(0, 0, 0, 0.06);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+        }
+        .glass-panel {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .light .glass-panel {
+            background: rgba(255, 255, 255, 0.92);
+            border: 1px solid rgba(0, 0, 0, 0.08);
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.sticky{position:sticky}.top-0{top:0px}.z-30{z-index:30}.mx-auto{margin-left:auto;margin-right:auto}.mt-1{margin-top:0.25rem}.ml-1{margin-left:0.25rem}.mr-1{margin-right:0.25rem}.flex{display:flex}.grid{display:grid}.h-11{height:2.75rem}.h-12{height:3rem}.h-20{height:5rem}.h-full{height:100%}.h-5{height:1.25rem}.min-h-screen{min-height:100vh}.w-11{width:2.75rem}.w-12{width:3rem}.w-full{width:100%}.w-5{width:1.25rem}.max-w-7xl{max-width:80rem}.flex-1{flex:1 1 0%}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:0.375rem}.gap-2\.5{gap:0.625rem}.gap-4{gap:1rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.space-x-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.375rem * var(--tw-space-x-reverse));margin-left:calc(0.375rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.625rem * var(--tw-space-x-reverse));margin-left:calc(0.625rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-3 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.75rem * var(--tw-space-x-reverse));margin-left:calc(0.75rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.space-x-2 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.5rem * var(--tw-space-x-reverse));margin-left:calc(0.5rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-3\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.875rem * var(--tw-space-x-reverse));margin-left:calc(0.875rem * calc(1 - var(--tw-space-x-reverse)))}.self-end{align-self:flex-end}.overflow-hidden{overflow:hidden}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-xl{border-radius:0.75rem}.rounded{border-radius:0.25rem}.rounded-md{border-radius:0.375rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-amber-500\/20{border-color:rgb(245 158 11 / 0.2)}.border-emerald-500\/20{border-color:rgb(16 185 129 / 0.2)}.border-indigo-500\/20{border-color:rgb(99 102 241 / 0.2)}.border-indigo-500\/30{border-color:rgb(99 102 241 / 0.3)}.border-indigo-500\/40{border-color:rgb(99 102 241 / 0.4)}.border-rose-500\/20{border-color:rgb(244 63 94 / 0.2)}.border-slate-700{--tw-border-opacity:1;border-color:rgb(51 65 85 / var(--tw-border-opacity, 1))}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59 / var(--tw-border-opacity, 1))}.border-emerald-500\/30{border-color:rgb(16 185 129 / 0.3)}.border-emerald-800\/30{border-color:rgb(6 95 70 / 0.3)}.border-rose-500\/30{border-color:rgb(244 63 94 / 0.3)}.border-rose-800\/40{border-color:rgb(159 18 57 / 0.4)}.bg-amber-500\/10{background-color:rgb(245 158 11 / 0.1)}.bg-emerald-500\/10{background-color:rgb(16 185 129 / 0.1)}.bg-indigo-500\/10{background-color:rgb(99 102 241 / 0.1)}.bg-indigo-600\/30{background-color:rgb(79 70 229 / 0.3)}.bg-rose-500\/10{background-color:rgb(244 63 94 / 0.1)}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-slate-800\/80{background-color:rgb(30 41 59 / 0.8)}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-emerald-500\/20{background-color:rgb(16 185 129 / 0.2)}.bg-emerald-950\/20{background-color:rgb(2 44 34 / 0.2)}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(79 70 229 / var(--tw-bg-opacity, 1))}.bg-rose-500\/20{background-color:rgb(244 63 94 / 0.2)}.bg-rose-950\/20{background-color:rgb(76 5 25 / 0.2)}.bg-slate-900\/60{background-color:rgb(15 23 42 / 0.6)}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-slate-950{--tw-gradient-from:#020617 var(--tw-gradient-from-position);--tw-gradient-to:rgb(2 6 23 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-indigo-500{--tw-gradient-from:#6366f1 var(--tw-gradient-from-position);--tw-gradient-to:rgb(99 102 241 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-indigo-950{--tw-gradient-to:rgb(30 27 75 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #1e1b4b var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-slate-900{--tw-gradient-to:#0f172a var(--tw-gradient-to-position)}.to-purple-600{--tw-gradient-to:#9333ea var(--tw-gradient-to-position)}.object-contain{object-fit:contain}.p-1{padding:0.25rem}.p-2\.5{padding:0.625rem}.p-5{padding:1.25rem}.p-1\.5{padding:0.375rem}.p-4{padding:1rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-8{padding-top:2rem;padding-bottom:2rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.pt-0\.5{padding-top:0.125rem}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-\[10px\]{font-size:10px}.text-\[9px\]{font-size:9px}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-tight{line-height:1.25}.tracking-wider{letter-spacing:0.05em}.text-slate-100{--tw-text-opacity:1;color:rgb(241 245 249 / var(--tw-text-opacity, 1))}.text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36 / var(--tw-text-opacity, 1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153 / var(--tw-text-opacity, 1))}.text-indigo-300{--tw-text-opacity:1;color:rgb(165 180 252 / var(--tw-text-opacity, 1))}.text-indigo-400{--tw-text-opacity:1;color:rgb(129 140 248 / var(--tw-text-opacity, 1))}.text-pink-400{--tw-text-opacity:1;color:rgb(244 114 182 / var(--tw-text-opacity, 1))}.text-rose-400{--tw-text-opacity:1;color:rgb(251 113 133 / var(--tw-text-opacity, 1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-indigo-600{--tw-text-opacity:1;color:rgb(79 70 229 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.line-through{-webkit-text-decoration-line:line-through;text-decoration-line:line-through}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.outline-none{outline:2px solid transparent;outline-offset:2px}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.selection\:bg-indigo-500 *::selection{--tw-bg-opacity:1;background-color:rgb(99 102 241 / var(--tw-bg-opacity, 1))}.selection\:text-white *::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.selection\:bg-indigo-500::selection{--tw-bg-opacity:1;background-color:rgb(99 102 241 / var(--tw-bg-opacity, 1))}.selection\:text-white::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:bg-indigo-600\/50:hover{background-color:rgb(79 70 229 / 0.5)}.hover\:bg-slate-700:hover{--tw-bg-opacity:1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-500\/30:hover{background-color:rgb(16 185 129 / 0.3)}.hover\:bg-indigo-500:hover{--tw-bg-opacity:1;background-color:rgb(99 102 241 / var(--tw-bg-opacity, 1))}.hover\:text-rose-400:hover{--tw-text-opacity:1;color:rgb(251 113 133 / var(--tw-text-opacity, 1))}.hover\:opacity-90:hover{opacity:0.9}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-indigo-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(99 102 241 / var(--tw-ring-opacity, 1))}@media (min-width: 640px){.sm\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:self-center{align-self:center}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}}@media (min-width: 768px){.md\:flex-row{flex-direction:row}.md\:items-center{align-items:center}}@media (min-width: 1024px){.lg\:px-8{padding-left:2rem;padding-right:2rem}}</style></head>
+<body class="bg-gradient-to-br from-slate-950 via-indigo-950 to-slate-900 text-slate-100 min-h-screen flex flex-col selection:bg-indigo-500 selection:text-white transition-colors duration-300" id="bodyTheme">
+
+    <!-- Top Navigation Bar -->
+    <header class="glass-panel border-b border-slate-800 light:border-slate-200 sticky top-0 z-30 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="w-12 h-12 rounded-full bg-white p-1 shadow-md border border-indigo-500/30 flex items-center justify-center overflow-hidden">
+                    <img src="rcpcoep-social.jpg" alt="RCPCOEP Logo" onerror="this.src='https://placehold.co/100x100?text=RCPCOEP'" class="w-full h-full object-contain">
+                </div>
+                <div>
+                    <h2 class="font-bold text-base leading-tight">Theory Assignments Tracker</h2>
+                    <p class="text-xs font-semibold text-indigo-400" id="userBadgeText">ahmed@rcpcoep • DIV-A (CO1) (Roll: 26co28)</p>
+                </div>
+            </div>
+            <div class="flex items-center space-x-2.5">
+                <a href="traker.html" class="text-xs font-semibold bg-indigo-600/30 hover:bg-indigo-600/50 text-indigo-300 px-3.5 py-2.5 rounded-xl transition border border-indigo-500/40 flex items-center space-x-1.5 shadow-sm">
+                    <i class="fa-solid fa-calendar-check text-xs"></i>
+                    <span>Attendance Tracker</span>
+                </a>
+                <button onclick="toggleTheme()" class="p-2.5 rounded-xl bg-slate-800/80 light:bg-slate-200 hover:bg-slate-700 text-slate-300 light:text-slate-700 transition border border-slate-700 light:border-slate-300">
+                    <i id="themeIcon" class="fa-solid fa-moon text-xs"></i>
+                </button>
+                <a href="studethu.html" class="text-xs font-semibold bg-slate-800/80 light:bg-slate-200 hover:bg-slate-700 text-slate-200 light:text-slate-800 px-3.5 py-2.5 rounded-xl transition flex items-center space-x-1.5 border border-slate-700 light:border-slate-300 shadow-sm">
+                    <i class="fa-solid fa-arrow-left text-pink-400"></i>
+                    <span>Switch Profile</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex-1 w-full space-y-6">
+        
+        <!-- Summary Cards Strip -->
+        <div class="grid grid-cols-1 sm:grid-cols-4 gap-4">
+            <div class="glass-card p-5 rounded-2xl border border-slate-800 light:border-slate-200 flex items-center justify-between">
+                <div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Total Assignments</span>
+                    <h3 class="text-2xl font-extrabold mt-1" id="statTotal">12</h3>
+                </div>
+                <div class="w-11 h-11 rounded-xl bg-indigo-500/10 text-indigo-400 flex items-center justify-center text-lg border border-indigo-500/20">
+                    <i class="fa-solid fa-list-check"></i>
+                </div>
+            </div>
+
+            <div class="glass-card p-5 rounded-2xl border border-slate-800 light:border-slate-200 flex items-center justify-between">
+                <div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-400">Submitted</span>
+                    <h3 class="text-2xl font-extrabold text-emerald-400 mt-1" id="statSubmitted">8</h3>
+                </div>
+                <div class="w-11 h-11 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-lg border border-emerald-500/20">
+                    <i class="fa-solid fa-check-double"></i>
+                </div>
+            </div>
+
+            <div class="glass-card p-5 rounded-2xl border border-slate-800 light:border-slate-200 flex items-center justify-between">
+                <div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Pending</span>
+                    <h3 class="text-2xl font-extrabold text-amber-400 mt-1" id="statPending">4</h3>
+                </div>
+                <div class="w-11 h-11 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-lg border border-amber-500/20">
+                    <i class="fa-solid fa-clock"></i>
+                </div>
+            </div>
+
+            <div class="glass-card p-5 rounded-2xl border border-slate-800 light:border-slate-200 flex items-center justify-between">
+                <div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-rose-400">Overdue (Past Due)</span>
+                    <h3 class="text-2xl font-extrabold text-rose-400 mt-1" id="statOverdue">3</h3>
+                </div>
+                <div class="w-11 h-11 rounded-xl bg-rose-500/10 text-rose-400 flex items-center justify-center text-lg border border-rose-500/20">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Action / Filter Strip -->
+        <div class="glass-card rounded-2xl p-5 border border-slate-800 light:border-slate-200 flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div>
+                <h3 class="text-lg font-bold">Theory Subject Deliverables (CA-1 / Mid-Term Cycle)</h3>
+                <p class="text-xs text-slate-400">Capped to the active evaluation window (Sep 1 – Oct 15, 2026). Late November/December slots excluded.</p>
+            </div>
+            
+            <div class="flex flex-wrap items-center gap-2.5">
+                <button onclick="generateRandomTheoryAssignments()" class="px-4 py-2 bg-gradient-to-r from-indigo-500 to-purple-600 hover:opacity-90 text-white font-bold text-xs rounded-xl shadow-md transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-arrows-rotate"></i>
+                    <span>Generate Realistic Active Slots</span>
+                </button>
+                <button onclick="addNewCustomTaskModal()" class="px-3.5 py-2 bg-slate-800 light:bg-slate-200 hover:bg-slate-700 text-slate-200 light:text-slate-800 font-semibold text-xs rounded-xl border border-slate-700 light:border-slate-300 transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-plus"></i>
+                    <span>Add Task</span>
+                </button>
+                <select id="filterSubject" onchange="renderAssignmentList()" class="px-3 py-2 bg-slate-900 light:bg-slate-100 border border-slate-700 light:border-slate-300 rounded-xl text-xs font-semibold outline-none focus:ring-2 focus:ring-indigo-500"><option value="ALL">All Theory Subjects</option><option value="UHV">UHV</option><option value="CS">CS</option><option value="EM1">EM1</option><option value="EM">EM</option><option value="PCC">PCC</option><option value="EC">EC</option></select>
+                <select id="filterStatus" onchange="renderAssignmentList()" class="px-3 py-2 bg-slate-900 light:bg-slate-100 border border-slate-700 light:border-slate-300 rounded-xl text-xs font-semibold outline-none focus:ring-2 focus:ring-indigo-500">
+                    <option value="ALL">All Statuses</option>
+                    <option value="PENDING">Pending Only</option>
+                    <option value="SUBMITTED">Submitted Only</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Assignments List Container -->
+        <div class="glass-card rounded-2xl p-5 border border-slate-800 light:border-slate-200">
+            <div id="assignmentList" class="space-y-3"><div class="p-4 rounded-xl border transition flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-emerald-950/20 light:bg-emerald-50/50 border-emerald-800/30 light:border-emerald-200">
+                    <div class="flex items-start space-x-3.5">
+                        <div class="pt-0.5">
+                            <input type="checkbox" checked="" onchange="toggleSubmission('TH-ASG-1')" class="w-5 h-5 rounded-md border-slate-700 text-indigo-600 focus:ring-indigo-500 cursor-pointer">
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded-md text-[10px] font-bold bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">UHV</span>
+                                <span class="text-xs font-semibold text-slate-400 line-through">UHV — Module 1 Theory Proofs &amp; Submission</span>
+                                
+                            </div>
+                            <div class="text-[11px] text-slate-400 mt-1 flex items-center gap-2">
+                                <span><i class="fa-regular fa-calendar mr-1"></i>Due: <strong>2026-09-17</strong></span>
+                                <span class="text-emerald-400"><i class="fa-solid fa-check ml-1 mr-1"></i>Completed on 2026-09-22</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center space-x-2 self-end sm:self-center">
+                        <button onclick="toggleSubmission('TH-ASG-1')" class="px-3 py-1.5 rounded-xl text-xs font-bold transition bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 hover:bg-emerald-500/30">
+                            <i class="fa-solid fa-check mr-1"></i> Submitted
+                        </button>
+                        <button onclick="deleteAssignment('TH-ASG-1')" class="text-slate-500 hover:text-rose-400 p-1.5 transition">
+                            <i class="fa-solid fa-trash-can text-xs"></i>
+                        </button>
+                    </div>
+                </div><div class="p-4 rounded-xl border transition flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-emerald-950/20 light:bg-emerald-50/50 border-emerald-800/30 light:border-emerald-200">
+                    <div class="flex items-start space-x-3.5">
+                        <div class="pt-0.5">
+                            <input type="checkbox" checked="" onchange="toggleSubmission('TH-ASG-2')" class="w-5 h-5 rounded-md border-slate-700 text-indigo-600 focus:ring-indigo-500 cursor-pointer">
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded-md text-[10px] font-bold bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">UHV</span>
+                                <span class="text-xs font-semibold text-slate-400 line-through">UHV — Internal Test 1 Concept Summary</span>
+                                
+                            </div>
+                            <div class="text-[11px] text-slate-400 mt-1 flex items-center gap-2">
+                                <span><i class="fa-regular fa-calendar mr-1"></i>Due: <strong>2026-10-07</strong></span>
+                                <span class="text-emerald-400"><i class="fa-solid fa-check ml-1 mr-1"></i>Completed on 2026-10-03</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center space-x-2 self-end sm:self-center">
+                        <button onclick="toggleSubmission('TH-ASG-2')" class="px-3 py-1.5 rounded-xl text-xs font-bold transition bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 hover:bg-emerald-500/30">
+                            <i class="fa-solid fa-check mr-1"></i> Submitted
+                        </button>
+                        <button onclick="deleteAssignment('TH-ASG-2')" class="text-slate-500 hover:text-rose-400 p-1.5 transition">
+                            <i class="fa-solid fa-trash-can text-xs"></i>
+                        </button>
+                    </div>
+                </div><div class="p-4 rounded-xl border transition flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-rose-950/20 light:bg-rose-50 border-rose-800/40">
+                    <div class="flex items-start space-x-3.5">
+                        <div class="pt-0.5">
+                            <input type="checkbox" onchange="toggleSubmission('TH-ASG-3')" class="w-5 h-5 rounded-md border-slate-700 text-indigo-600 focus:ring-indigo-500 cursor-pointer">
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded-md text-[10px] font-bold bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">CS</span>
+                                <span class="text-xs font-semibold text-slate-100 light:text-slate-800">CS — Internal Test 1 Concept Summary</span>
+                                <span class="text-[9px] font-bold bg-rose-500/20 text-rose-400 px-1.5 py-0.2 rounded border border-rose-500/30 uppercase">Overdue</span>
+                            </div>
+                            <div class="text-[11px] text-slate-400 mt-1 flex items-center gap-2">
+                                <span><i class="fa-regular fa-calendar mr-1"></i>Due: <strong>2026-09-23</strong></span>
+                                
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center space-x-2 self-end sm:self-center">
+                        <button onclick="toggleSubmission('TH-ASG-3')" class="px-3 py-1.5 rounded-xl text-xs font-bold transition bg-indigo-600 hover:bg-indigo-500 text-white shadow-sm">
+                            Mark Done
+                        </button>
+                        <button onclick="deleteAssignment('TH-ASG-3')" class="text-slate-500 hover:text-rose-400 p-1.5 transition">
+                            <i class="fa-solid fa-trash-can text-xs"></i>
+                        </button>
+                    </div>
+                </div><div class="p-4 rounded-xl border transition flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-emerald-950/20 light:bg-emerald-50/50 border-emerald-800/30 light:border-emerald-200">
+                    <div class="flex items-start space-x-3.5">
+                        <div class="pt-0.5">
+                            <input type="checkbox" checked="" onchange="toggleSubmission('TH-ASG-4')" class="w-5 h-5 rounded-md border-slate-700 text-indigo-600 focus:ring-indigo-500 cursor-pointer">
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded-md text-[10px] font-bold bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">CS</span>
+                                <span class="text-xs font-semibold text-slate-400 line-through">CS — Module 1 Theory Proofs &amp; Submission</span>
+                                
+                            </div>
+                            <div class="text-[11px] text-slate-400 mt-1 flex items-center gap-2">
+                                <span><i class="fa-regular fa-calendar mr-1"></i>Due: <strong>2026-10-03</strong></span>
+                                <span class="text-emerald-400"><i class="fa-solid fa-check ml-1 mr-1"></i>Completed on 2026-09-22</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center space-x-2 self-end sm:self-center">
+                        <button onclick="toggleSubmission('TH-ASG-4')" class="px-3 py-1.5 rounded-xl text-xs font-bold transition bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 hover:bg-emerald-500/30">
+                            <i class="fa-solid fa-check mr-1"></i> Submitted
+                        </button>
+                        <button onclick="deleteAssignment('TH-ASG-4')" class="text-slate-500 hover:text-rose-400 p-1.5 transition">
+                            <i class="fa-solid fa-trash-can text-xs"></i>
+                        </button>
+                    </div>
+                </div><div class="p-4 rounded-xl border transition flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-emerald-950/20 light:bg-emerald-50/50 border-emerald-800/30 light:border-emerald-200">
+                    <div class="flex items-start space-x-3.5">
+                        <div class="pt-0.5">
+                            <input type="checkbox" checked="" onchange="toggleSubmission('TH-ASG-5')" class="w-5 h-5 rounded-md border-slate-700 text-indigo-600 focus:ring-indigo-500 cursor-pointer">
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded-md text-[10px] font-bold bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">EM1</span>
+                                <span class="text-xs font-semibold text-slate-400 line-through">EM1 — Module 1 Theory Proofs &amp; Submission</span>
+                                
+                            </div>
+                            <div class="text-[11px] text-slate-400 mt-1 flex items-center gap-2">
+                                <span><i class="fa-regular fa-calendar mr-1"></i>Due: <strong>2026-09-17</strong></span>
+                                <span class="text-emerald-400"><i class="fa-solid fa-check ml-1 mr-1"></i>Completed on 2026-09-22</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center space-x-2 self-end sm:self-center">
+                        <button onclick="toggleSubmission('TH-ASG-5')" class="px-3 py-1.5 rounded-xl text-xs font-bold transition bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 hover:bg-emerald-500/30">
+                            <i class="fa-solid fa-check mr-1"></i> Submitted
+                        </button>
+                        <button onclick="deleteAssignment('TH-ASG-5')" class="text-slate-500 hover:text-rose-400 p-1.5 transition">
+                            <i class="fa-solid fa-trash-can text-xs"></i>
+                        </button>
+                    </div>
+                </div><div class="p-4 rounded-xl border transition flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-emerald-950/20 light:bg-emerald-50/50 border-emerald-800/30 light:border-emerald-200">
+                    <div class="flex items-start space-x-3.5">
+                        <div class="pt-0.5">
+                            <input type="checkbox" checked="" onchange="toggleSubmission('TH-ASG-6')" class="w-5 h-5 rounded-md border-slate-700 text-indigo-600 focus:ring-indigo-500 cursor-pointer">
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded-md text-[10px] font-bold bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">EM1</span>
+                                <span class="text-xs font-semibold text-slate-400 line-through">EM1 — Internal Test 1 Concept Summary</span>
+                                
+                            </div>
+                            <div class="text-[11px] text-slate-400 mt-1 flex items-center gap-2">
+                                <span><i class="fa-regular fa-calendar mr-1"></i>Due: <strong>2026-10-07</strong></span>
+                                <span class="text-emerald-400"><i class="fa-solid fa-check ml-1 mr-1"></i>Completed on 2026-10-03</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center space-x-2 self-end sm:self-center">
+                        <button onclick="toggleSubmission('TH-ASG-6')" class="px-3 py-1.5 rounded-xl text-xs font-bold transition bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 hover:bg-emerald-500/30">
+                            <i class="fa-solid fa-check mr-1"></i> Submitted
+                        </button>
+                        <button onclick="deleteAssignment('TH-ASG-6')" class="text-slate-500 hover:text-rose-400 p-1.5 transition">
+                            <i class="fa-solid fa-trash-can text-xs"></i>
+                        </button>
+                    </div>
+                </div><div class="p-4 rounded-xl border transition flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-emerald-950/20 light:bg-emerald-50/50 border-emerald-800/30 light:border-emerald-200">
+                    <div class="flex items-start space-x-3.5">
+                        <div class="pt-0.5">
+                            <input type="checkbox" checked="" onchange="toggleSubmission('TH-ASG-7')" class="w-5 h-5 rounded-md border-slate-700 text-indigo-600 focus:ring-indigo-500 cursor-pointer">
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded-md text-[10px] font-bold bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">EM</span>
+                                <span class="text-xs font-semibold text-slate-400 line-through">EM — Internal Test 1 Concept Summary</span>
+                                
+                            </div>
+                            <div class="text-[11px] text-slate-400 mt-1 flex items-center gap-2">
+                                <span><i class="fa-regular fa-calendar mr-1"></i>Due: <strong>2026-09-23</strong></span>
+                                <span class="text-emerald-400"><i class="fa-solid fa-check ml-1 mr-1"></i>Completed on 2026-09-22</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center space-x-2 self-end sm:self-center">
+                        <button onclick="toggleSubmission('TH-ASG-7')" class="px-3 py-1.5 rounded-xl text-xs font-bold transition bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 hover:bg-emerald-500/30">
+                            <i class="fa-solid fa-check mr-1"></i> Submitted
+                        </button>
+                        <button onclick="deleteAssignment('TH-ASG-7')" class="text-slate-500 hover:text-rose-400 p-1.5 transition">
+                            <i class="fa-solid fa-trash-can text-xs"></i>
+                        </button>
+                    </div>
+                </div><div class="p-4 rounded-xl border transition flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-emerald-950/20 light:bg-emerald-50/50 border-emerald-800/30 light:border-emerald-200">
+                    <div class="flex items-start space-x-3.5">
+                        <div class="pt-0.5">
+                            <input type="checkbox" checked="" onchange="toggleSubmission('TH-ASG-8')" class="w-5 h-5 rounded-md border-slate-700 text-indigo-600 focus:ring-indigo-500 cursor-pointer">
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded-md text-[10px] font-bold bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">EM</span>
+                                <span class="text-xs font-semibold text-slate-400 line-through">EM — Module 1 Theory Proofs &amp; Submission</span>
+                                
+                            </div>
+                            <div class="text-[11px] text-slate-400 mt-1 flex items-center gap-2">
+                                <span><i class="fa-regular fa-calendar mr-1"></i>Due: <strong>2026-10-03</strong></span>
+                                <span class="text-emerald-400"><i class="fa-solid fa-check ml-1 mr-1"></i>Completed on 2026-09-22</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center space-x-2 self-end sm:self-center">
+                        <button onclick="toggleSubmission('TH-ASG-8')" class="px-3 py-1.5 rounded-xl text-xs font-bold transition bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 hover:bg-emerald-500/30">
+                            <i class="fa-solid fa-check mr-1"></i> Submitted
+                        </button>
+                        <button onclick="deleteAssignment('TH-ASG-8')" class="text-slate-500 hover:text-rose-400 p-1.5 transition">
+                            <i class="fa-solid fa-trash-can text-xs"></i>
+                        </button>
+                    </div>
+                </div><div class="p-4 rounded-xl border transition flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-rose-950/20 light:bg-rose-50 border-rose-800/40">
+                    <div class="flex items-start space-x-3.5">
+                        <div class="pt-0.5">
+                            <input type="checkbox" onchange="toggleSubmission('TH-ASG-9')" class="w-5 h-5 rounded-md border-slate-700 text-indigo-600 focus:ring-indigo-500 cursor-pointer">
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded-md text-[10px] font-bold bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">PCC</span>
+                                <span class="text-xs font-semibold text-slate-100 light:text-slate-800">PCC — Module 1 Theory Proofs &amp; Submission</span>
+                                <span class="text-[9px] font-bold bg-rose-500/20 text-rose-400 px-1.5 py-0.2 rounded border border-rose-500/30 uppercase">Overdue</span>
+                            </div>
+                            <div class="text-[11px] text-slate-400 mt-1 flex items-center gap-2">
+                                <span><i class="fa-regular fa-calendar mr-1"></i>Due: <strong>2026-09-17</strong></span>
+                                
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center space-x-2 self-end sm:self-center">
+                        <button onclick="toggleSubmission('TH-ASG-9')" class="px-3 py-1.5 rounded-xl text-xs font-bold transition bg-indigo-600 hover:bg-indigo-500 text-white shadow-sm">
+                            Mark Done
+                        </button>
+                        <button onclick="deleteAssignment('TH-ASG-9')" class="text-slate-500 hover:text-rose-400 p-1.5 transition">
+                            <i class="fa-solid fa-trash-can text-xs"></i>
+                        </button>
+                    </div>
+                </div><div class="p-4 rounded-xl border transition flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-slate-900/60 light:bg-white border-slate-800 light:border-slate-200">
+                    <div class="flex items-start space-x-3.5">
+                        <div class="pt-0.5">
+                            <input type="checkbox" onchange="toggleSubmission('TH-ASG-10')" class="w-5 h-5 rounded-md border-slate-700 text-indigo-600 focus:ring-indigo-500 cursor-pointer">
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded-md text-[10px] font-bold bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">PCC</span>
+                                <span class="text-xs font-semibold text-slate-100 light:text-slate-800">PCC — Internal Test 1 Concept Summary</span>
+                                
+                            </div>
+                            <div class="text-[11px] text-slate-400 mt-1 flex items-center gap-2">
+                                <span><i class="fa-regular fa-calendar mr-1"></i>Due: <strong>2026-10-07</strong></span>
+                                
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center space-x-2 self-end sm:self-center">
+                        <button onclick="toggleSubmission('TH-ASG-10')" class="px-3 py-1.5 rounded-xl text-xs font-bold transition bg-indigo-600 hover:bg-indigo-500 text-white shadow-sm">
+                            Mark Done
+                        </button>
+                        <button onclick="deleteAssignment('TH-ASG-10')" class="text-slate-500 hover:text-rose-400 p-1.5 transition">
+                            <i class="fa-solid fa-trash-can text-xs"></i>
+                        </button>
+                    </div>
+                </div><div class="p-4 rounded-xl border transition flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-emerald-950/20 light:bg-emerald-50/50 border-emerald-800/30 light:border-emerald-200">
+                    <div class="flex items-start space-x-3.5">
+                        <div class="pt-0.5">
+                            <input type="checkbox" checked="" onchange="toggleSubmission('TH-ASG-11')" class="w-5 h-5 rounded-md border-slate-700 text-indigo-600 focus:ring-indigo-500 cursor-pointer">
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded-md text-[10px] font-bold bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">EC</span>
+                                <span class="text-xs font-semibold text-slate-400 line-through">EC — Internal Test 1 Concept Summary</span>
+                                
+                            </div>
+                            <div class="text-[11px] text-slate-400 mt-1 flex items-center gap-2">
+                                <span><i class="fa-regular fa-calendar mr-1"></i>Due: <strong>2026-09-23</strong></span>
+                                <span class="text-emerald-400"><i class="fa-solid fa-check ml-1 mr-1"></i>Completed on 2026-09-22</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center space-x-2 self-end sm:self-center">
+                        <button onclick="toggleSubmission('TH-ASG-11')" class="px-3 py-1.5 rounded-xl text-xs font-bold transition bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 hover:bg-emerald-500/30">
+                            <i class="fa-solid fa-check mr-1"></i> Submitted
+                        </button>
+                        <button onclick="deleteAssignment('TH-ASG-11')" class="text-slate-500 hover:text-rose-400 p-1.5 transition">
+                            <i class="fa-solid fa-trash-can text-xs"></i>
+                        </button>
+                    </div>
+                </div><div class="p-4 rounded-xl border transition flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-rose-950/20 light:bg-rose-50 border-rose-800/40">
+                    <div class="flex items-start space-x-3.5">
+                        <div class="pt-0.5">
+                            <input type="checkbox" onchange="toggleSubmission('TH-ASG-12')" class="w-5 h-5 rounded-md border-slate-700 text-indigo-600 focus:ring-indigo-500 cursor-pointer">
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded-md text-[10px] font-bold bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">EC</span>
+                                <span class="text-xs font-semibold text-slate-100 light:text-slate-800">EC — Module 1 Theory Proofs &amp; Submission</span>
+                                <span class="text-[9px] font-bold bg-rose-500/20 text-rose-400 px-1.5 py-0.2 rounded border border-rose-500/30 uppercase">Overdue</span>
+                            </div>
+                            <div class="text-[11px] text-slate-400 mt-1 flex items-center gap-2">
+                                <span><i class="fa-regular fa-calendar mr-1"></i>Due: <strong>2026-10-03</strong></span>
+                                
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center space-x-2 self-end sm:self-center">
+                        <button onclick="toggleSubmission('TH-ASG-12')" class="px-3 py-1.5 rounded-xl text-xs font-bold transition bg-indigo-600 hover:bg-indigo-500 text-white shadow-sm">
+                            Mark Done
+                        </button>
+                        <button onclick="deleteAssignment('TH-ASG-12')" class="text-slate-500 hover:text-rose-400 p-1.5 transition">
+                            <i class="fa-solid fa-trash-can text-xs"></i>
+                        </button>
+                    </div>
+                </div></div>
+        </div>
+
+    </main>
+
+    <script>
+        const masterTimetables = {
+            "DIV-A (AIML1)": {
+                "Mon": [{ slots: [1], name: { ALL: "EM1" } }, { slots: [2], name: { ALL: "EC" } }, { slots: [3], name: { BATCH1: "PCC (L)", BATCH2: "WDL (L)", BATCH3: "TS (T)" } }],
+                "Tue": [{ slots: [1, 2], name: { ALL: "EM" } }, { slots: [3], name: { BATCH1: "WDL (L)", BATCH2: "PCC (L)", BATCH3: "ECL (L)" } }, { slots: [6], name: { ALL: "PCC" } }, { slots: [7], name: { ALL: "EC" } }, { slots: [8], name: { ALL: "UHV" } }],
+                "Wed": [{ slots: [1], name: { ALL: "CS" } }, { slots: [2], name: { ALL: "EC" } }, { slots: [3, 4], name: { ALL: "EM1" } }, { slots: [5], name: { BATCH1: "WDL (L)", BATCH2: "ECL (L)", BATCH3: "PCC (L)" } }, { slots: [7], name: { ALL: "UHV" } }, { slots: [8], name: { ALL: "SD/MENT" } }],
+                "Thu": [{ slots: [1], name: { BATCH1: "PCC (L)", BATCH2: "TS (T)", BATCH3: "WDL (L)" } }, { slots: [3, 4], name: { ALL: "PCC" } }, { slots: [5], name: { BATCH1: "ECL (L)", BATCH2: "PCC (L)", BATCH3: "WDL (L)" } }, { slots: [7], name: { ALL: "EM1" } }],
+                "Fri": [{ slots: [1], name: { BATCH1: "TS (T)", BATCH2: "WDL (L)", BATCH3: "PCC (L)" } }, { slots: [3], name: { ALL: "CS" } }, { slots: [4], name: { ALL: "EM1" } }, { slots: [9], name: { ALL: "TECHNO" } }],
+                "Sat": [], "Sun": []
+            },
+            "DIV-B (AIML2)": {
+                "Mon": [{ slots: [2], name: { ALL: "PCC" } }, { slots: [3], name: { ALL: "EM1" } }, { slots: [5], name: { BATCH1: "WDL (L)", BATCH2: "TS (T)", BATCH3: "PCC (L)" } }, { slots: [7], name: { ALL: "EC" } }],
+                "Tue": [{ slots: [1], name: { BATCH1: "PCC (L)", BATCH2: "ECL (L)", BATCH3: "WDL (L)" } }, { slots: [3], name: { ALL: "EM" } }, { slots: [5], name: { BATCH1: "WDL (L)", BATCH2: "PCC (L)", BATCH3: "TS (T)" } }, { slots: [7], name: { ALL: "EM1" } }, { slots: [8], name: { ALL: "SD/MENT" } }],
+                "Wed": [{ slots: [3, 4], name: { BATCH1: "TS (T)", BATCH2: "WDL (L)", BATCH3: "PCC (L)" } }, { slots: [6], name: { ALL: "UHV" } }, { slots: [7], name: { ALL: "EM1" } }, { slots: [8], name: { ALL: "EC" } }],
+                "Thu": [{ slots: [2], name: { ALL: "CS" } }, { slots: [3], name: { ALL: "UHV" } }, { slots: [5], name: { ALL: "EM" } }, { slots: [6], name: { ALL: "PCC" } }, { slots: [7], name: { BATCH1: "ECL (L)", BATCH2: "PCC (L)", BATCH3: "WDL (L)" } }],
+                "Fri": [{ slots: [2], name: { ALL: "CS" } }, { slots: [3], name: { ALL: "EM1" } }, { slots: [4], name: { ALL: "EC" } }, { slots: [7], name: { BATCH1: "PCC (L)", BATCH2: "WDL (L)", BATCH3: "ECL (L)" } }, { slots: [9], name: { ALL: "TECHNO" } }],
+                "Sat": [], "Sun": []
+            },
+            "DIV-C (CO1)": {
+                "Mon": [{ slots: [1], name: { BATCH1: "WDL (L)", BATCH2: "PCC (L)", BATCH3: "TS (T)" } }, { slots: [3], name: { ALL: "UHV" } }, { slots: [4], name: { ALL: "CS" } }, { slots: [6], name: { ALL: "EM1" } }],
+                "Tue": [{ slots: [1, 2], name: { BATCH1: "PCC (L)", BATCH2: "PCC (L)", BATCH3: "WDL (L)" } }, { slots: [3], name: { ALL: "EM" } }, { slots: [5], name: { BATCH1: "WDL (L)", BATCH2: "ETS (L)", BATCH3: "EC (L)" } }, { slots: [7], name: { ALL: "PCC" } }, { slots: [8], name: { ALL: "EC" } }],
+                "Wed": [{ slots: [3], name: { ALL: "CS" } }, { slots: [4], name: { ALL: "EM" } }, { slots: [6], name: { ALL: "EM1" } }, { slots: [7], name: { ALL: "EC" } }, { slots: [8], name: { ALL: "SD/MENT" } }],
+                "Thu": [{ slots: [1, 2], name: { BATCH1: "PCC (L)", BATCH2: "EC (L)", BATCH3: "WDL (L)" } }, { slots: [3], name: { ALL: "EC" } }, { slots: [4], name: { ALL: "EM1" } }, { slots: [6], name: { ALL: "PCC" } }, { slots: [7, 8], name: { BATCH1: "TS (T)", BATCH3: "PCC (L)" } }],
+                "Fri": [{ slots: [1], name: { ALL: "EM1" } }, { slots: [2], name: { ALL: "UHV" } }, { slots: [3], name: { BATCH1: "EC (L)", BATCH2: "WDL (L)", BATCH3: "PCC (L)" } }, { slots: [7], name: { BATCH2: "WDL (L)" } }, { slots: [9], name: { ALL: "TECHNO" } }],
+                "Sat": [], "Sun": []
+            },
+            "DIV-D (CO2)": {
+                "Mon": [{ slots: [1], name: { ALL: "EC" } }, { slots: [2], name: { ALL: "EM1" } }, { slots: [3], name: { ALL: "EM" } }, { slots: [5], name: { BATCH1: "PCC (L)", BATCH2: "EC (L)", BATCH3: "WDL (L)" } }],
+                "Tue": [{ slots: [2], name: { ALL: "EM1" } }, { slots: [3], name: { ALL: "EC" } }, { slots: [4], name: { ALL: "PCC" } }, { slots: [6], name: { ALL: "CS" } }, { slots: [7], name: { ALL: "EM" } }, { slots: [8], name: { ALL: "UHV" } }],
+                "Wed": [{ slots: [1], name: { ALL: "CS" } }, { slots: [2], name: { ALL: "EM1" } }, { slots: [3], name: { BATCH1: "EC (L)", BATCH2: "PCC (L)", BATCH3: "WDL (L)" } }, { slots: [6], name: { ALL: "UHV" } }, { slots: [7], name: { BATCH1: "WDL (L)", BATCH2: "PCC (L)", BATCH3: "TS (T)" } }],
+                "Thu": [{ slots: [3], name: { BATCH1: "PCC (L)", BATCH2: "ECL (L)", BATCH3: "WDL (L)" } }, { slots: [6], name: { ALL: "EC" } }, { slots: [7], name: { ALL: "SD/MENT" } }],
+                "Fri": [{ slots: [1], name: { BATCH1: "PCC (L)", BATCH2: "WDL (L)", BATCH3: "EC (L)" } }, { slots: [3], name: { ALL: "PCC" } }, { slots: [4], name: { ALL: "EM1" } }, { slots: [7], name: { BATCH1: "WDL (L)", BATCH2: "TS (T)", BATCH3: "PCC (L)" } }, { slots: [9], name: { ALL: "TECHNO" } }],
+                "Sat": [], "Sun": []
+            },
+            "DIV-E (DS)": {
+                "Mon": [{ slots: [2], name: { ALL: "EC" } }, { slots: [3], name: { BATCH1: "WDL (L)", BATCH2: "ECL (L)", BATCH3: "PCC (L)" } }, { slots: [6], name: { ALL: "EM1" } }],
+                "Tue": [{ slots: [2], name: { ALL: "EM1" } }, { slots: [3], name: { BATCH1: "PCC (L)", BATCH2: "WDL (L)", BATCH3: "TS (T)" } }, { slots: [6], name: { ALL: "CS" } }, { slots: [7], name: { BATCH1: "ECL (L)", BATCH2: "PCC (L)" } }],
+                "Wed": [{ slots: [1], name: { BATCH1: "WDL (L)", BATCH3: "ECL (L)" } }, { slots: [3], name: { ALL: "EM1" } }, { slots: [4], name: { ALL: "EC" } }, { slots: [6], name: { ALL: "EM" } }, { slots: [7], name: { ALL: "UHV" } }],
+                "Thu": [{ slots: [1], name: { ALL: "EM1" } }, { slots: [2], name: { ALL: "EM" } }, { slots: [3], name: { ALL: "EC" } }, { slots: [5], name: { BATCH1: "TS (T)", BATCH2: "PCC (L)", BATCH3: "WDL (L)" } }, { slots: [7], name: { ALL: "PCC" } }, { slots: [8], name: { ALL: "CS" } }],
+                "Fri": [{ slots: [1], name: { ALL: "UHV" } }, { slots: [2], name: { ALL: "PCC" } }, { slots: [3], name: { BATCH1: "WDL (L)", BATCH2: "TS (T)", BATCH3: "PCC (L)" } }, { slots: [7], name: { BATCH1: "PCC (L)", BATCH3: "WDL (L)" } }, { slots: [9], name: { ALL: "TECHNO" } }],
+                "Sat": [], "Sun": []
+            },
+            "DIV-F (ECE)": {
+                "Mon": [{ slots: [1], name: { ALL: "EM1" } }, { slots: [2], name: { ALL: "EP" } }, { slots: [3], name: { BATCH1: "CSL (L)", BATCH2: "TS (T)", BATCH3: "OOPL (L)" } }, { slots: [6], name: { ALL: "EM" } }, { slots: [7], name: { BATCH1: "TS (T)", BATCH2: "WDL (L)", BATCH3: "CSL (L)" } }],
+                "Tue": [{ slots: [1], name: { ALL: "CS" } }, { slots: [2], name: { ALL: "PCC" } }, { slots: [3], name: { ALL: "EP" } }, { slots: [4], name: { ALL: "EM1" } }, { slots: [6], name: { ALL: "UHV" } }, { slots: [7], name: { BATCH2: "OOPL (L)", BATCH3: "EPL (L)" } }],
+                "Wed": [{ slots: [1], name: { BATCH1: "OOPL (L)", BATCH2: "EPL (L)", BATCH3: "TS (T)" } }, { slots: [2], name: { BATCH1: "WDL (L)" } }, { slots: [3], name: { ALL: "EM" } }, { slots: [4], name: { ALL: "PCC" } }, { slots: [6], name: { ALL: "WDL" } }, { slots: [7], name: { ALL: "EM1" } }, { slots: [8], name: { ALL: "CS" } }],
+                "Thu": [{ slots: [3], name: { ALL: "EM1" } }, { slots: [4], name: { ALL: "WDL" } }, { slots: [6], name: { ALL: "SD/MENT" } }],
+                "Fri": [{ slots: [1], name: { BATCH1: "EPL (L)", BATCH2: "CSL (L)", BATCH3: "WDL (L)" } }, { slots: [3], name: { ALL: "UHV" } }, { slots: [4], name: { ALL: "EP" } }, { slots: [9], name: { ALL: "TECHNO" } }],
+                "Sat": [], "Sun": []
+            },
+            "DIV-G (ECS)": {
+                "Mon": [{ slots: [2], name: { ALL: "EM1" } }, { slots: [3], name: { ALL: "EP" } }, { slots: [4], name: { ALL: "PCC" } }, { slots: [6], name: { ALL: "CS" } }, { slots: [7], name: { ALL: "UHV" } }, { slots: [8], name: { ALL: "SD/MENT" } }],
+                "Tue": [{ slots: [1], name: { BATCH1: "WDL (L)", BATCH2: "TS (T)", BATCH3: "PCC (L)" } }, { slots: [3], name: { ALL: "PCC" } }, { slots: [4], name: { ALL: "CS" } }],
+                "Wed": [{ slots: [2], name: { ALL: "EM1" } }, { slots: [3], name: { ALL: "EP" } }, { slots: [4], name: { ALL: "UHV" } }, { slots: [6], name: { ALL: "EM" } }, { slots: [7], name: { BATCH1: "TS (T)", BATCH2: "EPL (L)", BATCH3: "WDL (L)" } }],
+                "Thu": [{ slots: [1], name: { BATCH1: "PCC (L)", BATCH2: "WDL (L)", BATCH3: "EPL (L)" } }, { slots: [3], name: { ALL: "EP" } }, { slots: [4], name: { ALL: "PCC" } }, { slots: [6], name: { ALL: "EM1" } }, { slots: [7], name: { BATCH3: "WDL (L)", BATCH1: "EPL (L)", BATCH2: "WDL (L)", BATCH3: "TS (T)" } }],
+                "Fri": [{ slots: [1], name: { BATCH1: "WDL (L)", BATCH2: "PCC (L)" } }, { slots: [3], name: { ALL: "EM" } }, { slots: [4], name: { ALL: "EM1" } }, { slots: [7], name: { BATCH3: "WDL (L)", BATCH1: "EPL (L)", BATCH2: "WDL (L)", BATCH3: "TS (T)" } }, { slots: [9], name: { ALL: "TECHNO" } }],
+                "Sat": [], "Sun": []
+            },
+            "DIV-H (MECH)": {
+                "Mon": [{ slots: [1], name: { BATCH1: "PCC (L)", BATCH2: "WDL (L)", BATCH3: "TS (T)" } }, { slots: [3], name: { ALL: "CS" } }, { slots: [4], name: { ALL: "EP" } }, { slots: [6], name: { ALL: "EM1" } }, { slots: [7], name: { BATCH1: "WDL (L)", BATCH3: "EPL (L)" } }],
+                "Tue": [{ slots: [1], name: { ALL: "CS" } }, { slots: [3], name: { ALL: "PCC" } }, { slots: [5], name: { BATCH1: "EPL (L)", BATCH2: "PCC (L)", BATCH3: "WDL (L)" } }, { slots: [7], name: { ALL: "EM1" } }, { slots: [8], name: { ALL: "UHV" } }],
+                "Wed": [{ slots: [2], name: { ALL: "EM1" } }, { slots: [3], name: { ALL: "UHV" } }, { slots: [4], name: { ALL: "EP" } }],
+                "Thu": [{ slots: [1], name: { BATCH1: "WDL (L)", BATCH2: "TS (T)", BATCH3: "PCC (L)" } }, { slots: [3], name: { ALL: "BEE" } }, { slots: [4], name: { ALL: "PCC" } }, { slots: [6], name: { BATCH1: "TS (T)", BATCH2: "EPL (L)", BATCH3: "WDL (L)" } }, { slots: [8], name: { ALL: "SD/MENT" } }],
+                "Fri": [{ slots: [2], name: { ALL: "EM1" } }, { slots: [3], name: { ALL: "EP" } }, { slots: [4], name: { ALL: "BEE" } }, { slots: [7], name: { BATCH2: "WDL (L)" } }, { slots: [9], name: { ALL: "TECHNO" } }],
+                "Sat": [], "Sun": []
+            },
+            "DIV-I (CIVIL)": {
+                "Mon": [{ slots: [1], name: { ALL: "EPL (L)" } }, { slots: [3], name: { ALL: "PCC" } }, { slots: [4], name: { ALL: "EM1" } }, { slots: [6], name: { ALL: "SAP" } }, { slots: [8], name: { ALL: "SD/MENT" } }],
+                "Tue": [{ slots: [2], name: { ALL: "EP" } }, { slots: [4], name: { ALL: "EGL (L)" } }, { slots: [6], name: { ALL: "EM1" } }, { slots: [7], name: { ALL: "PCC" } }, { slots: [8], name: { ALL: "UHV" } }],
+                "Wed": [{ slots: [3], name: { ALL: "UHV" } }, { slots: [5], name: { ALL: "PCC" } }, { slots: [7], name: { ALL: "CS" } }, { slots: [8], name: { ALL: "EM1" } }],
+                "Thu": [{ slots: [2], name: { ALL: "EGL (L)" } }, { slots: [4], name: { ALL: "EP" } }, { slots: [6], name: { ALL: "SAP" } }],
+                "Fri": [{ slots: [1], name: { ALL: "EM1" } }, { slots: [2], name: { ALL: "EP" } }, { slots: [3], name: { ALL: "PCC" } }, { slots: [4], name: { ALL: "CS" } }, { slots: [7], name: { ALL: "TS (T)" } }, { slots: [9], name: { ALL: "TECHNO" } }],
+                "Sat": [], "Sun": []
+            }
+        };
+
+        let currentUser = null;
+        let assignmentsList = [];
+        
+        // Real-World Term Calendar Bounds
+        const termStartDate = new Date(2026, 8, 1);   // September 1, 2026
+        const maxCycleDate = new Date(2026, 9, 15);   // October 15, 2026 (CA-1 Evaluation Cap)
+        const todayDate = new Date(2026, 9, 3, 23, 59, 59); // Current Live Term Date: Oct 3, 2026
+
+        document.addEventListener('DOMContentLoaded', () => {
+            if (localStorage.getItem('aik_theme') === 'light') toggleTheme(true);
+
+            const savedUser = localStorage.getItem('aik_master_user');
+            if (!savedUser) {
+                window.location.href = 'index.html';
+                return;
+            }
+
+            currentUser = JSON.parse(savedUser);
+            document.getElementById('userBadgeText').innerText = `${currentUser.name} • ${currentUser.division} (Roll: ${currentUser.rollNo})`;
+
+            const savedAssignments = localStorage.getItem('aik_master_assignments');
+            if (savedAssignments) {
+                assignmentsList = JSON.parse(savedAssignments);
+                // Sanitize any existing December-stretched tasks
+                sanitizePastOutlierAssignments();
+            } else {
+                generateRandomTheoryAssignments(false);
+            }
+
+            populateSubjectFilter();
+            renderAssignmentList();
+        });
+
+        // Strip or clamp unrealistic December due dates if left over from previous tests
+        function sanitizePastOutlierAssignments() {
+            let modified = false;
+            assignmentsList.forEach(a => {
+                const d = new Date(a.dueDate);
+                if (d > maxCycleDate) {
+                    // Clamp to early October
+                    a.dueDate = "2026-10-06";
+                    modified = true;
+                }
+            });
+            if (modified) saveAssignments();
+        }
+
+        function toggleTheme(forceLight = false) {
+            const body = document.body;
+            const html = document.getElementById('htmlRoot');
+            const icon = document.getElementById('themeIcon');
+            
+            if (forceLight || !body.classList.contains('light')) {
+                body.classList.add('light');
+                html.classList.add('light');
+                body.className = "bg-gradient-to-br from-slate-100 via-indigo-50 to-slate-200 text-slate-900 min-h-screen flex flex-col selection:bg-indigo-500 selection:text-white transition-colors duration-300 light";
+                icon.className = "fa-solid fa-sun text-amber-500";
+                localStorage.setItem('aik_theme', 'light');
+            } else {
+                body.classList.remove('light');
+                html.classList.remove('light');
+                body.className = "bg-gradient-to-br from-slate-950 via-indigo-950 to-slate-900 text-slate-100 min-h-screen flex flex-col selection:bg-indigo-500 selection:text-white transition-colors duration-300";
+                icon.className = "fa-solid fa-moon text-xs";
+                localStorage.setItem('aik_theme', 'dark');
+            }
+        }
+
+        function getTheorySubjectsForCurrentStudent() {
+            const timetable = masterTimetables[currentUser.division] || {};
+            const theorySubjects = new Set();
+
+            Object.values(timetable).forEach(daySlots => {
+                daySlots.forEach(entry => {
+                    const subName = entry.name.ALL || entry.name[currentUser.batch];
+                    if (subName) {
+                        if (!subName.includes('(L)') && !subName.includes('(T)') && subName !== "SD/MENT" && subName !== "TECHNO") {
+                            theorySubjects.add(subName.trim());
+                        }
+                    }
+                });
+            });
+
+            if (theorySubjects.size === 0) {
+                theorySubjects.add("EM1");
+                theorySubjects.add("EC");
+                theorySubjects.add("CS");
+                theorySubjects.add("PCC");
+            }
+            return Array.from(theorySubjects);
+        }
+
+        // Generate Real-World Term Assignments (Bounded to Sep 8 – Oct 10, 2026)
+        function generateRandomTheoryAssignments(alertOnComplete = true) {
+            const theorySubs = getTheorySubjectsForCurrentStudent();
+            const taskTypes = [
+                "Continuous Assessment #1 Problem Set",
+                "Module 1 Theory Proofs & Submission",
+                "Tutorial Question Bank (Part A)",
+                "Internal Test 1 Concept Summary"
+            ];
+
+            const generated = [];
+            let counter = 1;
+
+            theorySubs.forEach(subject => {
+                for (let i = 0; i < 2; i++) {
+                    const randomTask = taskTypes[(counter + i) % taskTypes.length];
+                    
+                    // Realistic Term Schedule:
+                    // Task 1: Due in mid/late September (Sep 14 to Sep 26) -> Already passed, simulates past deliverables
+                    // Task 2: Due in early October (Oct 2 to Oct 10) -> Immediate CA-1 deadline
+                    let dueDay, dueMonth;
+                    if (i === 0) {
+                        dueMonth = 8; // September
+                        dueDay = 14 + ((counter * 3) % 12); // Sep 14 - Sep 26
+                    } else {
+                        dueMonth = 9; // October
+                        dueDay = 3 + ((counter * 2) % 8);   // Oct 3 - Oct 10
+                    }
+
+                    const dueDateStr = `2026-${String(dueMonth + 1).padStart(2, '0')}-${String(dueDay).padStart(2, '0')}`;
+                    const isDuePast = new Date(2026, dueMonth, dueDay) < todayDate;
+
+                    // Realistic state simulation:
+                    const isSubmitted = isDuePast ? (counter % 3 !== 0) : false;
+                    let submittedDate = isSubmitted ? "2026-09-22" : null;
+
+                    generated.push({
+                        id: `TH-ASG-${counter++}`,
+                        subject: subject,
+                        title: `${subject} — ${randomTask}`,
+                        dueDate: dueDateStr,
+                        submitted: isSubmitted,
+                        submittedDate: submittedDate
+                    });
+                }
+            });
+
+            assignmentsList = generated;
+            saveAssignments();
+            populateSubjectFilter();
+            renderAssignmentList();
+
+            if (alertOnComplete) alert(`Generated ${assignmentsList.length} realistic coursework deliverables (Capped to CA-1 Term Window)!`);
+        }
+
+        // Toggle Submission State (With Real-World Date Bounds)
+        function toggleSubmission(asgId) {
+            const item = assignmentsList.find(a => a.id === asgId);
+            if (!item) return;
+
+            if (!item.submitted) {
+                // Cannot mark as submitted in the future past today (Oct 3, 2026)
+                const now = new Date();
+                const currentDateKey = "2026-10-03";
+
+                item.submitted = true;
+                item.submittedDate = currentDateKey;
+            } else {
+                item.submitted = false;
+                item.submittedDate = null;
+            }
+
+            saveAssignments();
+            renderAssignmentList();
+        }
+
+        function addNewCustomTaskModal() {
+            const theorySubs = getTheorySubjectsForCurrentStudent();
+            const subject = prompt(`Enter Theory Subject (${theorySubs.join(', ')}):`, theorySubs[0]);
+            if (!subject) return;
+
+            const title = prompt("Enter Assignment Title:");
+            if (!title) return;
+
+            const dueDate = prompt("Enter Due Date between 2026-09-01 and 2026-10-15 (YYYY-MM-DD):", "2026-10-08");
+            if (!dueDate) return;
+
+            const parsedDue = new Date(dueDate);
+            if (isNaN(parsedDue.getTime()) || parsedDue < termStartDate || parsedDue > maxCycleDate) {
+                alert("Invalid Date: Due dates must remain within the active academic term window (September 1, 2026 – October 15, 2026).");
+                return;
+            }
+
+            assignmentsList.unshift({
+                id: `CUSTOM-${Date.now()}`,
+                subject: subject.trim().toUpperCase(),
+                title: title.trim(),
+                dueDate: dueDate,
+                submitted: false,
+                submittedDate: null
+            });
+
+            saveAssignments();
+            populateSubjectFilter();
+            renderAssignmentList();
+        }
+
+        function deleteAssignment(asgId) {
+            assignmentsList = assignmentsList.filter(a => a.id !== asgId);
+            saveAssignments();
+            renderAssignmentList();
+        }
+
+        function saveAssignments() {
+            localStorage.setItem('aik_master_assignments', JSON.stringify(assignmentsList));
+        }
+
+        function populateSubjectFilter() {
+            const select = document.getElementById('filterSubject');
+            const currentVal = select.value;
+            select.innerHTML = '<option value="ALL">All Theory Subjects</option>';
+            
+            const distinctSubjects = [...new Set(assignmentsList.map(a => a.subject))];
+            distinctSubjects.forEach(sub => {
+                const opt = document.createElement('option');
+                opt.value = sub;
+                opt.innerText = sub;
+                select.appendChild(opt);
+            });
+
+            if (distinctSubjects.includes(currentVal)) select.value = currentVal;
+        }
+
+        function renderAssignmentList() {
+            const listEl = document.getElementById('assignmentList');
+            const subFilter = document.getElementById('filterSubject').value;
+            const statusFilter = document.getElementById('filterStatus').value;
+
+            listEl.innerHTML = '';
+
+            let total = assignmentsList.length;
+            let submittedCount = 0;
+            let overdueCount = 0;
+
+            assignmentsList.forEach(item => {
+                if (item.submitted) submittedCount++;
+                else if (new Date(item.dueDate) < todayDate) overdueCount++;
+            });
+
+            const pendingCount = total - submittedCount;
+            document.getElementById('statTotal').innerText = total;
+            document.getElementById('statSubmitted').innerText = submittedCount;
+            document.getElementById('statPending').innerText = pendingCount;
+            document.getElementById('statOverdue').innerText = overdueCount;
+
+            const filtered = assignmentsList.filter(item => {
+                const matchSub = (subFilter === "ALL" || item.subject === subFilter);
+                const matchStatus = (statusFilter === "ALL") ||
+                                    (statusFilter === "SUBMITTED" && item.submitted) ||
+                                    (statusFilter === "PENDING" && !item.submitted);
+                return matchSub && matchStatus;
+            });
+
+            if (filtered.length === 0) {
+                listEl.innerHTML = `
+                    <div class="text-center py-12 text-slate-400 space-y-2">
+                        <i class="fa-solid fa-folder-open text-3xl opacity-40"></i>
+                        <p class="text-xs">No assignments match your active filter.</p>
+                    </div>`;
+                return;
+            }
+
+            filtered.forEach(item => {
+                const isOverdue = !item.submitted && (new Date(item.dueDate) < todayDate);
+                
+                const card = document.createElement('div');
+                card.className = `p-4 rounded-xl border transition flex flex-col sm:flex-row sm:items-center justify-between gap-3 ${
+                    item.submitted 
+                        ? 'bg-emerald-950/20 light:bg-emerald-50/50 border-emerald-800/30 light:border-emerald-200' 
+                        : (isOverdue ? 'bg-rose-950/20 light:bg-rose-50 border-rose-800/40' : 'bg-slate-900/60 light:bg-white border-slate-800 light:border-slate-200')
+                }`;
+
+                card.innerHTML = `
+                    <div class="flex items-start space-x-3.5">
+                        <div class="pt-0.5">
+                            <input type="checkbox" ${item.submitted ? 'checked' : ''} onchange="toggleSubmission('${item.id}')" class="w-5 h-5 rounded-md border-slate-700 text-indigo-600 focus:ring-indigo-500 cursor-pointer">
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded-md text-[10px] font-bold bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">${item.subject}</span>
+                                <span class="text-xs font-semibold ${item.submitted ? 'text-slate-400 line-through' : 'text-slate-100 light:text-slate-800'}">${item.title}</span>
+                                ${isOverdue ? '<span class="text-[9px] font-bold bg-rose-500/20 text-rose-400 px-1.5 py-0.2 rounded border border-rose-500/30 uppercase">Overdue</span>' : ''}
+                            </div>
+                            <div class="text-[11px] text-slate-400 mt-1 flex items-center gap-2">
+                                <span><i class="fa-regular fa-calendar mr-1"></i>Due: <strong>${item.dueDate}</strong></span>
+                                ${item.submitted ? `<span class="text-emerald-400"><i class="fa-solid fa-check ml-1 mr-1"></i>Completed on ${item.submittedDate || 'Yes'}</span>` : ''}
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center space-x-2 self-end sm:self-center">
+                        <button onclick="toggleSubmission('${item.id}')" class="px-3 py-1.5 rounded-xl text-xs font-bold transition ${
+                            item.submitted
+                                ? 'bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 hover:bg-emerald-500/30'
+                                : 'bg-indigo-600 hover:bg-indigo-500 text-white shadow-sm'
+                        }">
+                            ${item.submitted ? '<i class="fa-solid fa-check mr-1"></i> Submitted' : 'Mark Done'}
+                        </button>
+                        <button onclick="deleteAssignment('${item.id}')" class="text-slate-500 hover:text-rose-400 p-1.5 transition">
+                            <i class="fa-solid fa-trash-can text-xs"></i>
+                        </button>
+                    </div>
+                `;
+                listEl.appendChild(card);
+            });
+        }
+    </script>
+
+</body></html>
+
+
+
+
+
